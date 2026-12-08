@@ -1,7 +1,133 @@
 [
-  {"id":"niji-neon-kimono","code":"--sref 1830524178 2688930422 --profile kb51gek 9qy185c --stylize 1000 --niji 8","name":"霓虹和服少女","medium":"Niji 8 · 日系插画","colors":["#2f6fd6","#f0456b","#27b59a"],"description":"暗蓝夜色里一弯大月亮，人物被青、粉、黄的霓虹色块直接照亮，边缘柔光加前景散景，画面像舞台灯下的一帧 MV。","use":"MV 定帧、角色海报、夜景氛围插画","captions":["作者示例 · 月下和服"],"tested":false,"source":"Kōda @aimikoda","url":"https://x.com/aimikoda/status/2127154526918492575","date":"2026-12-03"},
-  {"id":"niji-chibi-warrior","code":"--sref 3092380778 78345491 --profile 43552ok --stylize 1000 --niji 8","name":"白底 Q 版战士","medium":"Niji 8 · 卡通","colors":["#d8332f","#2b2b2b","#e8c94a"],"description":"大头短身的 Q 版比例，粗黑线加手绘颗粒质感，毛边披风和角盔细节很满，纯白底直接能抠图用。","use":"Q 版角色设定、贴纸表情包、白底素材","captions":["作者示例 · 维京小战士"],"tested":false,"source":"imhealingmachine @imhealmachine","url":"https://x.com/imhealmachine/status/2125598597353988238","date":"2026-12-02"},
-  {"id":"7963391236","code":"--sref 7963391236","name":"洋红长腿角色","medium":"风格化 3D","colors":["#be267b","#473b51","#728083"],"description":"极细长的四肢拉开角色轮廓，洋红边缘光勾出脸和衣褶，背景压在暗青灰里。","use":"角色设定、三视图、短片角色开发","captions":["作者示例 · 兔子角色","作者示例 · 人物角色"],"tested":false,"source":"就爱迟到 @AIGCxxx","url":"https://x.com/AIGCxxx/status/2124946727304409231","date":"2026-11-23"},
-  {"id":"1599144119","code":"--sref 1599144119","name":"街头手工木偶","medium":"定格动画质感","colors":["#c44839","#28546b","#ab8967"],"description":"毛线头发、针织帽和手绘大眼睛保留了手作的痕迹，红蓝衣装从虚化的涂鸦墙前跳出来。","use":"定格动画风短片、玩偶 IP、角色设定","captions":["作者示例 · 涂鸦墙","作者示例 · 针织帽","作者示例 · 红兜帽","作者示例 · 木偶"],"tested":false,"source":"OscarAI @Artedeingenio","url":"https://x.com/Artedeingenio/status/2124803650786926766","date":"2026-11-23"},
-  {"id":"3414761933","code":"--sref 3414761933","name":"霓虹绒面玩具","medium":"绒面 3D","colors":["#eb76bd","#8055a5","#37304b"],"description":"粉紫霓虹照亮绒面和颗粒，暗背景衬出玩具轮廓。女孩、橘猫和机器人的实测图里，都能看到这组配色和光感。","use":"潮玩海报、夜景小场景、玩具 IP","captions":["作者示例 · 玩具角色","实测 · 女孩","实测 · 橘猫","实测 · 机器人"],"tested":true,"source":"Latte @0xbisc","url":"https://x.com/0xbisc/status/2122907405378101254","date":"2026-11-18"}
+  {
+    "id": "mix-vclddb",
+    "code": "--sref 1606019467 3744482610 --profile ttsehr9 --sw 1000 --stylize 250 --niji 8",
+    "name": "imhealingmachine · 1606019467",
+    "medium": "Niji 8 · 插画",
+    "colors": [
+      "#030203",
+      "#fdfdfc",
+      "#0d88ea"
+    ],
+    "description": "New Characters {Character Description}, two views, fullbody front, closeup face, simple white background",
+    "use": "",
+    "captions": [
+      "作者示例 · imhealingmachine",
+      "作者示例 · imhealingmachine"
+    ],
+    "tested": false,
+    "source": "imhealingmachine @imhealmachine",
+    "url": "https://x.com/imhealmachine/status/2129950204359213306",
+    "date": "2026-12-08",
+    "refs": [
+      "https://x.com/imhealmachine/status/2129950204359213306"
+    ]
+  },
+  {
+    "id": "niji-neon-kimono",
+    "code": "--sref 1830524178 2688930422 --profile kb51gek 9qy185c --stylize 1000 --niji 8",
+    "name": "霓虹和服少女",
+    "medium": "Niji 8 · 日系插画",
+    "colors": [
+      "#2f6fd6",
+      "#f0456b",
+      "#27b59a"
+    ],
+    "description": "暗蓝夜色里一弯大月亮，人物被青、粉、黄的霓虹色块直接照亮，边缘柔光加前景散景，画面像舞台灯下的一帧 MV。",
+    "use": "MV 定帧、角色海报、夜景氛围插画",
+    "captions": [
+      "作者示例 · 月下和服"
+    ],
+    "tested": false,
+    "source": "Kōda @aimikoda",
+    "url": "https://x.com/aimikoda/status/2127154526918492575",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "niji-chibi-warrior",
+    "code": "--sref 3092380778 78345491 --profile 43552ok --stylize 1000 --niji 8",
+    "name": "白底 Q 版战士",
+    "medium": "Niji 8 · 卡通",
+    "colors": [
+      "#d8332f",
+      "#2b2b2b",
+      "#e8c94a"
+    ],
+    "description": "大头短身的 Q 版比例，粗黑线加手绘颗粒质感，毛边披风和角盔细节很满，纯白底直接能抠图用。",
+    "use": "Q 版角色设定、贴纸表情包、白底素材",
+    "captions": [
+      "作者示例 · 维京小战士"
+    ],
+    "tested": false,
+    "source": "imhealingmachine @imhealmachine",
+    "url": "https://x.com/imhealmachine/status/2125598597353988238",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "7963391236",
+    "code": "--sref 7963391236",
+    "name": "洋红长腿角色",
+    "medium": "风格化 3D",
+    "colors": [
+      "#be267b",
+      "#473b51",
+      "#728083"
+    ],
+    "description": "极细长的四肢拉开角色轮廓，洋红边缘光勾出脸和衣褶，背景压在暗青灰里。",
+    "use": "角色设定、三视图、短片角色开发",
+    "captions": [
+      "作者示例 · 兔子角色",
+      "作者示例 · 人物角色"
+    ],
+    "tested": false,
+    "source": "就爱迟到 @AIGCxxx",
+    "url": "https://x.com/AIGCxxx/status/2124946727304409231",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "1599144119",
+    "code": "--sref 1599144119",
+    "name": "街头手工木偶",
+    "medium": "定格动画质感",
+    "colors": [
+      "#c44839",
+      "#28546b",
+      "#ab8967"
+    ],
+    "description": "毛线头发、针织帽和手绘大眼睛保留了手作的痕迹，红蓝衣装从虚化的涂鸦墙前跳出来。",
+    "use": "定格动画风短片、玩偶 IP、角色设定",
+    "captions": [
+      "作者示例 · 涂鸦墙",
+      "作者示例 · 针织帽",
+      "作者示例 · 红兜帽",
+      "作者示例 · 木偶"
+    ],
+    "tested": false,
+    "source": "OscarAI @Artedeingenio",
+    "url": "https://x.com/Artedeingenio/status/2124803650786926766",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "3414761933",
+    "code": "--sref 3414761933",
+    "name": "霓虹绒面玩具",
+    "medium": "绒面 3D",
+    "colors": [
+      "#eb76bd",
+      "#8055a5",
+      "#37304b"
+    ],
+    "description": "粉紫霓虹照亮绒面和颗粒，暗背景衬出玩具轮廓。女孩、橘猫和机器人的实测图里，都能看到这组配色和光感。",
+    "use": "潮玩海报、夜景小场景、玩具 IP",
+    "captions": [
+      "作者示例 · 玩具角色",
+      "实测 · 女孩",
+      "实测 · 橘猫",
+      "实测 · 机器人"
+    ],
+    "tested": true,
+    "source": "Latte @0xbisc",
+    "url": "https://x.com/0xbisc/status/2122907405378101254",
+    "date": "2026-11-18"
+  }
 ]
