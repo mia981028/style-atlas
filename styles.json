@@ -1,5 +1,28 @@
 [
   {
+    "id": "mix-lp0any",
+    "code": "--sref 205059193 --profile mwc45dq --profile c5izeiu",
+    "name": "sref 205059193",
+    "medium": "Midjourney",
+    "colors": [
+      "#cdd0ec",
+      "#336acb",
+      "#96a9d0"
+    ],
+    "description": "a cute textured digital painting,Preserve the entire current composition exactly as it is: a dense flock of white Hello kitty in a vertical…",
+    "use": "",
+    "captions": [
+      "MJ 作品"
+    ],
+    "tested": false,
+    "source": "Midjourney",
+    "url": "https://www.midjourney.com/jobs/0a9497e7-e832-4d3e-8714-850620fcee41?index=3",
+    "date": "2026-12-08",
+    "refs": [
+      "https://www.midjourney.com/jobs/0a9497e7-e832-4d3e-8714-850620fcee41?index=3"
+    ]
+  },
+  {
     "id": "mix-1ffp9ll",
     "code": "--sref 3925989607 --profile 1uea8zt --stylize 75",
     "name": "sref 3925989607",
