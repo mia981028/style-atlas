@@ -1,5 +1,28 @@
 [
   {
+    "id": "mix-qlym59",
+    "code": "--sref https://s.mj.run/9X0_2yvJQC0 https://s.mj.run/7dZb2tfPSg8 --profile 6xamojk",
+    "name": "sref https://s.mj.run/9X0_2yvJQC0",
+    "medium": "Midjourney",
+    "colors": [
+      "#d94326",
+      "#060d0a",
+      "#6d6856"
+    ],
+    "description": "SIMONE WEIL, French philosopher, thirty-three years old, frontal head-and-shoulders portrait looking straight at the viewer, centered and s…",
+    "use": "",
+    "captions": [
+      "MJ 作品"
+    ],
+    "tested": false,
+    "source": "Midjourney",
+    "url": "https://www.midjourney.com/jobs/6a64e6ae-3220-4dc7-8968-157981784b0d?index=0",
+    "date": "2026-12-08",
+    "refs": [
+      "https://www.midjourney.com/jobs/6a64e6ae-3220-4dc7-8968-157981784b0d?index=0"
+    ]
+  },
+  {
     "id": "mix-13azqi3",
     "code": "--sref 2791842605 --profile lnu5iwt",
     "name": "sref 2791842605",
