@@ -1,5 +1,28 @@
 [
   {
+    "id": "mix-1ffp9ll",
+    "code": "--sref 3925989607 --profile 1uea8zt --stylize 75",
+    "name": "sref 3925989607",
+    "medium": "Midjourney",
+    "colors": [
+      "#fd4823",
+      "#72b9fc",
+      "#edeff1"
+    ],
+    "description": "orange beast of hunger on two feet, no background, t pose",
+    "use": "",
+    "captions": [
+      "MJ 作品"
+    ],
+    "tested": false,
+    "source": "Midjourney",
+    "url": "https://www.midjourney.com/jobs/20f260aa-12bf-474d-bda3-12db845c1ec3?index=2",
+    "date": "2026-12-08",
+    "refs": [
+      "https://www.midjourney.com/jobs/20f260aa-12bf-474d-bda3-12db845c1ec3?index=2"
+    ]
+  },
+  {
     "id": "mix-vclddb",
     "code": "--sref 1606019467 3744482610 --profile ttsehr9 --sw 1000 --stylize 250 --niji 8",
     "name": "imhealingmachine · 1606019467",
