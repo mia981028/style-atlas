@@ -1,5 +1,28 @@
 [
   {
+    "id": "mix-1xftw0m",
+    "code": "--sref 4039530655::2 --sref 3127424728::3 --sref 2422710014::1 --sref 3226659544",
+    "name": "sref 4039530655::2",
+    "medium": "Midjourney",
+    "colors": [
+      "#8e5250",
+      "#51312b",
+      "#6c89cf"
+    ],
+    "description": "an extreme close up portrait of a person with glistening skin and vivid green eyes rosasnv",
+    "use": "",
+    "captions": [
+      "MJ 作品"
+    ],
+    "tested": false,
+    "source": "Midjourney",
+    "url": "https://www.midjourney.com/jobs/8169710a-b78c-4924-81e1-148d376fd64e?index=1",
+    "date": "2026-12-08",
+    "refs": [
+      "https://www.midjourney.com/jobs/8169710a-b78c-4924-81e1-148d376fd64e?index=1"
+    ]
+  },
+  {
     "id": "mix-1dapfvt",
     "code": "--sref https://s.mj.run/a4B7pCzgEvY --sref https://s.mj.run/Yyjo2C-p_00 --sref https://s.mj.run/ZM5Oa8cde7s --sref https://s.mj.run/YAIFF40jDYs --sref https://s.mj.run/RK7cNIRN5wc --sref https://s.mj.run/ht1kq4CmnhI --sref https://s.mj.run/4VWdDtzo5Uc --sref https://s.mj.run/4K6KPbj2Cek --sref https://s.mj.run/R74NDeb07Z0 --sref https://s.mj.run/qyvhOYh4qH4 --sref https://s.mj.run/bFDyaRR8ow4 --sref https://s.mj.run/Cfwa1Vaih2o --sref https://s.mj.run/g20tJvdOxAg --sref https://s.mj.run/KdJSeiaqty0 --sref https://s.mj.run/LKFKxCSwLYU --sref https://s.mj.run/WiY7wYSgr80 --profile tqfolo7 --profile qui1u4j",
     "name": "sref https://s.mj.run/a4B7pCzgEvY",
