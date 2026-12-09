@@ -1,5 +1,31 @@
 [
   {
+    "id": "mix-180ir3e",
+    "code": "--sref 141497741 3166888179 --v 8.2",
+    "name": "ibexdream · 141497741",
+    "medium": "Midjourney V8.2",
+    "colors": [
+      "#e5c4a8",
+      "#ec9275",
+      "#f1371d"
+    ],
+    "description": "Experiment with this Sref mix in @midjourney mjyaoyj",
+    "use": "",
+    "captions": [
+      "作者示例 · ibexdream",
+      "作者示例 · ibexdream",
+      "作者示例 · ibexdream",
+      "作者示例 · ibexdream"
+    ],
+    "tested": false,
+    "source": "ibexdream @ibexdream",
+    "url": "https://x.com/ibexdream/status/2130374790401970687",
+    "date": "2026-12-09",
+    "refs": [
+      "https://x.com/ibexdream/status/2130374790401970687"
+    ]
+  },
+  {
     "id": "mix-1xftw0m",
     "code": "--sref 4039530655::2 --sref 3127424728::3 --sref 2422710014::1 --sref 3226659544",
     "name": "sref 4039530655::2",
