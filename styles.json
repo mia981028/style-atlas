@@ -1,5 +1,31 @@
 [
   {
+    "id": "mix-3633824304-z7c2z8i",
+    "code": "--ar 3:4 --sref 3633824304 3683770044::3.5 --profile z7c2z8i --stylize 1000 --hd --v 9",
+    "name": "复古网点角色设定",
+    "medium": "Midjourney V9 · 日系插画",
+    "colors": [
+      "#3a5fa8",
+      "#d9483b",
+      "#9fc49a"
+    ],
+    "description": "粗细变化的墨线加平涂，纸张底色带一点网点颗粒，红、蓝、薄荷绿撞色很亮。一张图里同时放全身正面和面部大特写，人物、机甲、怪物都能出，像 90 年代动画设定稿。 作者提示词模板：{角色描述}，两种视角，全身正面，面部特写，简洁的白色背景",
+    "use": "角色设定、机甲/怪物设计、动画风海报、IP 人设",
+    "captions": [
+      "作者示例 · 墨镜少年",
+      "作者示例 · 白发女士",
+      "作者示例 · 鲨鱼机甲",
+      "作者示例 · 怪物战士"
+    ],
+    "tested": false,
+    "source": "imhealingmachine @imhealmachine",
+    "url": "https://x.com/imhealmachine/status/2132064444821930048",
+    "date": "2026-12-14",
+    "refs": [
+      "https://x.com/imhealmachine/status/2132064444821930048"
+    ]
+  },
+  {
     "id": "mix-1irsfzt",
     "code": "--sref 3529837638 --profile 423jq1r --profile a57qhy2 --v 9",
     "name": "sref 3529837638",
