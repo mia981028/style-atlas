@@ -1,5 +1,28 @@
 [
   {
+    "id": "mix-1tv5wkc",
+    "code": "--sref 651984951 --profile me7y2pw --profile 7ry7bkd --v 9",
+    "name": "sref 651984951",
+    "medium": "Midjourney V9",
+    "colors": [
+      "#292a2f",
+      "#516f70",
+      "#6daf96"
+    ],
+    "description": "poster quality. No photorealism, airbrushing, glossy CGI, or painterly brushwork. eqvztie",
+    "use": "",
+    "captions": [
+      "MJ 作品"
+    ],
+    "tested": false,
+    "source": "Midjourney",
+    "url": "https://www.midjourney.com/jobs/09db211e-d49d-4131-ba75-a6f0b3ec4361?index=3",
+    "date": "2026-12-15",
+    "refs": [
+      "https://www.midjourney.com/jobs/09db211e-d49d-4131-ba75-a6f0b3ec4361?index=3"
+    ]
+  },
+  {
     "id": "mix-3633824304-z7c2z8i",
     "code": "--ar 3:4 --sref 3633824304 3683770044::3.5 --profile z7c2z8i --stylize 1000 --hd --v 9",
     "name": "复古网点角色设定",
