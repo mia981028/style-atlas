@@ -1,5 +1,31 @@
 [
   {
+    "id": "mb-ihdxuiz-mix8",
+    "code": "--profile ihdxuiz hagvtt1 9i8unqn 2yzo15z q1zhx29 zmuvoru 4lj6eu6 bmtw96k",
+    "name": "迷幻摇滚拼贴怪物",
+    "medium": "Midjourney V9 · 照片拼贴",
+    "colors": [
+      "#e2452b",
+      "#2f8f86",
+      "#f2c62e"
+    ],
+    "description": "旧票根、演出照片和贴纸铺满整张画面，中间撞出一个张大嘴的怪物头，蘑菇帽、汉堡、扎染色块都是实拍质感。颜色很饱和，像 70 年代摇滚乐迷的剪贴海报。作者用 8 个 moodboard 混合，没有 sref，在 V9 里使用。",
+    "use": "音乐海报、潮流周边、专辑封面、怪诞角色",
+    "captions": [
+      "作者示例 · 蘑菇帽绿脸",
+      "作者示例 · 培根蘑菇人",
+      "作者示例 · 彩毛怪与汉堡",
+      "作者示例 · 滑板蘑菇人"
+    ],
+    "tested": false,
+    "source": "Rory Flynn @Ror_Fly",
+    "url": "https://x.com/Ror_Fly/status/2132954337735233542",
+    "date": "2026-12-16",
+    "refs": [
+      "https://x.com/Ror_Fly/status/2132954337735233542"
+    ]
+  },
+  {
     "id": "mix-1tv5wkc",
     "code": "--sref 651984951 --profile me7y2pw --profile 7ry7bkd --v 9",
     "name": "sref 651984951",
